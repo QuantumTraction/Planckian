@@ -1,0 +1,8 @@
+study_id,family,Ccap,se,Rplane,Rplane_se
+Legros2019_Bi2212_p0.23,cuprate,1.1,0.3,1.02,0.08
+Legros2019_LSCO_p0.24,cuprate,0.9,0.3,0.98,0.09
+Bruin2013_Sr3Ru2O7_QCP,ruthenate,1.5,0.3,,
+Bruin2013_CeCoIn5,heavy_fermion,1.1,0.2,,
+Bruin2013_BaFe2AsP2,pnictide,2.2,0.4,,
+Organic_TMTSF2PF6,organic,0.9,0.2,,
+Simple_Cu_highT,simple_metal,0.8,0.15,,
